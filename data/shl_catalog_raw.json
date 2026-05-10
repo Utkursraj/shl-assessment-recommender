@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Automata Pro (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-pro-new/",
+    "description": "An AI-powered coding simulation assessment that evaluates candidate’s programming ability. Offers a familiar IDE environment available in over 40 different programming languages and tests candidates using real-world coding problems. Your use of this assessment product may be subject to New York City Law 144 (Regulation of the Use of Automated Employment Decision Tools) (dated July 5, 2023). Compliance with Law 144 is your responsibility.\r\nRead more on https://www.shl.com/legal/shl-us-regulatory-compliance/",
+    "job_levels": "Mid-Professional, Professional Individual Contributor,",
+    "assessment_length": "Approximate Completion Time in minutes = max 60 Test Type: S Remote Testing:",
+    "test_type": "General"
+  },
+  {
+    "name": "Automata - SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-sql-new/",
+    "description": "A simulated query writing test that measures the ability to write SQL queries to perform DDL, DML and DCL tasks.",
+    "job_levels": "Mid-Professional, Professional Individual Contributor,",
+    "assessment_length": "Approximate Completion Time in minutes = max 30 Test Type: S Remote Testing:",
+    "test_type": "General"
+  },
+  {
+    "name": "C++ Programming (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-programming-new-4122/",
+    "description": "Multi-choice test that measures the knowledge of programming in the C++ language and the ability to use the C++ standard library to write code.",
+    "job_levels": "Mid-Professional, Professional Individual Contributor,",
+    "assessment_length": "Approximate Completion Time in minutes = 10 Test Type: K Remote Testing:",
+    "test_type": "General"
+  },
+  {
+    "name": "Econometrics (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/econometrics-new/",
+    "description": "Multi-choice test that measures the knowledge of statistical concepts, exploratory analysis and statistical testing required to analyze economic data.",
+    "job_levels": "Graduate, Mid-Professional, Professional Individual Contributor,",
+    "assessment_length": "Approximate Completion Time in minutes = 11 Test Type: K Remote Testing:",
+    "test_type": "General"
+  },
+  {
+    "name": "Professional 8.0 JFA",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/professional-8-0-jfa/",
+    "description": "The Professional 8.0 Job-Focused Assessment is designed for all non-managerial professional/individual contributor positions. It measures behaviors that underlie successful performance in a professional/individual contributor setting across a wide range of industries.",
+    "job_levels": "Professional Individual Contributor,",
+    "assessment_length": "Approximate Completion Time in minutes = 16 Test Type: B K P Remote Testing:",
+    "test_type": "General"
+  }
+]
